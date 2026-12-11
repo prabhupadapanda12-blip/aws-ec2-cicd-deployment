@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CV / Resume website of Prabhupada Panda — Cloud Engineer | AWS Cloud Engineer | Java Full Stack Developer | Software Engineer">
+  <title>Prabhupada Panda | Cloud Engineer &amp; Full Stack Developer</title>
+  <link rel="stylesheet" href="styles.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Font Awesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- Progress bar (scroll indicator) -->
+  <div id="progress-bar"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">&lt;Prabhu /&gt;</a>
+      <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="nav-menu" class="nav-menu">
+        <ul>
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#internship" class="nav-link">Internship</a></li>
+          <li><a href="#education" class="nav-link">Education</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="hero">
+    <div class="hero-grid">
+      <div class="hero-content">
+        <p class="hero-greeting">Hi, I'm</p>
+        <h1 class="hero-name">Prabhupada Panda</h1>
+        <h2 class="hero-role"><span id="typed-role"></span><span class="caret">|</span></h2>
+        <p class="hero-bio">
+          Motivated MCA student with practical experience in Java, C, AWS Cloud, Docker,
+          MySQL, Git and REST APIs. Skilled in developing responsive full-stack web
+          applications and cloud-based solutions.
+        </p>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Contact Me</a>
+          <a href="#projects" class="btn btn-secondary">View My Projects</a>
+        </div>
+        <div class="hero-socials">
+          <a href="mailto:prabhupadapanda74@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+          <a href="tel:+919692538520" aria-label="Phone"><i class="fa-solid fa-phone"></i></a>
+          <a href="https://wa.me/919692538520" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+          <a href="https://www.linkedin.com/in/prabhupadapanda12" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://github.com/prabhupadapanda12-blip" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-card">
+          <div class="avatar-initials">PP</div>
+          <h3 class="avatar-name">Prabhupada Panda</h3>
+          <p class="avatar-role">Cloud &amp; Full Stack Developer</p>
+          <div class="avatar-meta">
+            <span><i class="fa-solid fa-location-dot"></i> Baleswar, Odisha</span>
+            <span><i class="fa-solid fa-graduation-cap"></i> MCA (2025 - Present)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a href="#about" class="scroll-down" aria-label="Scroll down">
+      <i class="fa-solid fa-chevron-down"></i>
+    </a>
+  </section>
+<!-- About -->
+  <section id="about" class="section reveal">
+    <div class="container">
+      <h2 class="section-title"><span>About</span> Me</h2>
+      <div class="about-grid">
+        <div class="about-photo reveal-left">
+          <div class="photo-placeholder">
+            <i class="fa-solid fa-user"></i>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p>
+            Hello! I'm <strong>Prabhupada Panda</strong>, a motivated
+            <strong>MCA student</strong> with practical experience in
+            <strong>Java, C, AWS Cloud, Docker, MySQL, Git and REST APIs</strong>.
+            I'm skilled in developing responsive full-stack web applications and
+            cloud-based solutions, with a strong understanding of Object-Oriented
+            Programming, Database Management, SDLC and Cloud Computing.
+          </p>
+          <p>
+            I'm seeking opportunities as a <strong>Cloud Engineer, AWS Cloud Engineer,
+            Java Developer, Full Stack Developer or Software Engineer</strong>. I enjoy
+            building full-stack applications and cloud-based solutions, contributing to
+            hackathons and open source projects, and continuously learning new technologies.
+          </p>
+          <ul class="about-info">
+            <li><i class="fa-solid fa-user"></i><span>Name:</span> Prabhupada Panda</li>
+            <li><i class="fa-solid fa-envelope"></i><span>Email:</span> prabhupadapanda74@gmail.com</li>
+            <li><i class="fa-solid fa-phone"></i><span>Phone:</span> +91 96925 38520</li>
+            <li><i class="fa-solid fa-location-dot"></i><span>Location:</span> Baleswar, Odisha, India</li>
+            <li><i class="fa-brands fa-linkedin-in"></i><span>LinkedIn:</span> linkedin.com/in/prabhupadapanda12</li>
+            <li><i class="fa-brands fa-github"></i><span>GitHub:</span> github.com/prabhupadapanda12-blip</li>
+            <li><i class="fa-solid fa-graduation-cap"></i><span>Study:</span> MCA (2025 - Present)</li>
+          </ul>
+          <div class="languages">
+            <span class="lang-label">Languages:</span>
+            <span class="lang-tag">English</span>
+            <span class="lang-tag">Hindi</span>
+            <span class="lang-tag">Odia</span>
+          </div>
+          <a href="#" class="btn btn-primary" id="download-cv">
+            <i class="fa-solid fa-download"></i> Download CV
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Technical Skills -->
+  <section id="skills" class="section section-alt reveal">
+    <div class="container">
+      <h2 class="section-title">Technical <span>Skills</span></h2>
+      <div class="skills-grid">
+        <div class="skill-card reveal-left">
+          <h3><i class="fa-solid fa-code"></i> Programming Languages</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">Java</span>
+            <span class="tech-tag">C</span>
+            <span class="tech-tag">HTML5</span>
+            <span class="tech-tag">CSS3</span>
+          </div>
+        </div>
+        <div class="skill-card reveal-right">
+          <h3><i class="fa-solid fa-cloud"></i> Cloud</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">AWS EC2</span>
+            <span class="tech-tag">AWS S3</span>
+            <span class="tech-tag">AWS IAM</span>
+            <span class="tech-tag">AWS VPC</span>
+            <span class="tech-tag">Auto Scaling</span>
+            <span class="tech-tag">CloudWatch</span>
+          </div>
+        </div>
+        <div class="skill-card reveal-left">
+          <h3><i class="fa-solid fa-database"></i> Database</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">MySQL</span>
+          </div>
+        </div>
+        <div class="skill-card reveal-right">
+          <h3><i class="fa-solid fa-gears"></i> DevOps</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">Docker</span>
+            <span class="tech-tag">Git</span>
+            <span class="tech-tag">GitHub</span>
+          </div>
+        </div>
+        <div class="skill-card reveal-left">
+          <h3><i class="fa-solid fa-toolbox"></i> Tools &amp; IDEs</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">VS Code</span>
+            <span class="tech-tag">IntelliJ IDEA</span>
+            <span class="tech-tag">Eclipse</span>
+          </div>
+        </div>
+        <div class="skill-card reveal-right">
+          <h3><i class="fa-solid fa-desktop"></i> Operating Systems</h3>
+          <div class="tech-tags">
+            <span class="tech-tag">Windows</span>
+            <span class="tech-tag">Linux</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Core Competencies -->
+      <div class="competencies reveal">
+        <h3>Core Competencies</h3>
+        <div class="comp-tags">
+          <span>Java</span><span>AWS</span><span>Cloud Computing</span><span>REST APIs</span>
+          <span>Docker</span><span>Git</span><span>GitHub</span><span>MySQL</span>
+          <span>Full Stack Development</span><span>Object-Oriented Programming</span>
+          <span>SDLC</span><span>Problem Solving</span><span>Team Collaboration</span>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Internship -->
+  <section id="internship" class="section reveal">
+    <div class="container">
+      <h2 class="section-title">My <span>Internship</span></h2>
+      <div class="timeline">
+        <div class="timeline-item reveal-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <h3>Full Stack Developer Intern</h3>
+            <p class="timeline-company">Centurion University of Technology and Management <span>2 Months</span></p>
+            <ul class="timeline-desc-list">
+              <li>Developed <strong>TravelVerse</strong>, a travel booking web application using Spring Boot, Node.js, JavaScript, and MySQL.</li>
+              <li>Built responsive user interfaces, developed REST APIs, and integrated the frontend with the backend.</li>
+              <li>Managed MySQL databases and supported testing and deployment.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Education -->
+  <section id="education" class="section section-alt reveal">
+    <div class="container">
+      <h2 class="section-title"><span>My</span> Education</h2>
+      <div class="education-grid">
+        <div class="edu-card reveal-left">
+          <div class="edu-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+          <h3>Master of Computer Applications</h3>
+          <p class="edu-school">Centurion University of Technology and Management</p>
+          <p class="edu-years">2025 - Present</p>
+          <p>CGPA: 8.50 (Semester I) | 8.55 (Semester II)</p>
+        </div>
+        <div class="edu-card reveal-up">
+          <div class="edu-icon"><i class="fa-solid fa-flask"></i></div>
+          <h3>Bachelor of Science (B.Sc.)</h3>
+          <p class="edu-years">2021 - 2024</p>
+          <p>Completed with 72% aggregate.</p>
+        </div>
+        <div class="edu-card reveal-right">
+          <div class="edu-icon"><i class="fa-solid fa-school"></i></div>
+          <h3>Higher Secondary (12th)</h3>
+          <p class="edu-years">2019 - 2021</p>
+          <p>Completed with 63%.</p>
+        </div>
+        <div class="edu-card reveal-up">
+          <div class="edu-icon"><i class="fa-solid fa-book-open"></i></div>
+          <h3>Secondary Education (10th)</h3>
+          <p class="edu-years">2019</p>
+          <p>Completed Board of Secondary Education with 59%.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Projects -->
+  <section id="projects" class="section reveal">
+    <div class="container">
+      <h2 class="section-title">My <span>Projects</span></h2>
+      <div class="projects-grid">
+        <div class="project-card project-featured reveal-left">
+          <div class="project-thumb"><i class="fa-solid fa-plane"></i></div>
+          <div class="project-body">
+            <div class="project-head">
+              <h3>TravelVerse</h3>
+              <span class="project-date">May - Jun 2026</span>
+            </div>
+            <p class="project-subtitle">Full Stack Travel Booking Platform</p>
+            <p>
+              Developed a full-stack travel booking platform with authentication, REST APIs,
+              responsive UI, and database integration. Built with Spring Boot, Node.js and MySQL.
+            </p>
+            <div class="project-tags">
+              <span>Spring Boot</span><span>Node.js</span><span>MySQL</span><span>REST APIs</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal-left">
+          <div class="project-thumb"><i class="fa-solid fa-hands-helping"></i></div>
+          <div class="project-body">
+            <div class="project-head">
+              <h3>Helping Hand</h3>
+              <span class="project-date">Feb 2026</span>
+            </div>
+            <p class="project-subtitle">Donation Platform (Hackathon)</p>
+            <p>
+              Built a donation platform connecting donors directly with recipients, improving
+              transparency and accessibility.
+            </p>
+            <div class="project-tags">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card reveal-right">
+          <div class="project-thumb"><i class="fa-solid fa-robot"></i></div>
+          <div class="project-body">
+            <div class="project-head">
+              <h3>Scholar Bot</h3>
+            </div>
+            <p class="project-subtitle">Java Chatbot</p>
+            <p>
+              Designed a chatbot with a modular backend architecture to process and manage
+              user queries efficiently.
+            </p>
+            <div class="project-tags">
+              <span>Java</span><span>Spring Boot</span>
+            </div>
+          </div>
+        </div>
+        <div class="project-card project-featured reveal-right">
+          <div class="project-thumb"><i class="fa-solid fa-shield-halved"></i></div>
+          <div class="project-body">
+            <div class="project-head">
+              <h3>CrowdShield</h3>
+              <span class="project-date">Oct 2026 - Present</span>
+            </div>
+            <p class="project-subtitle">AI-Powered Crowd Safety &amp; Stampede Prevention</p>
+            <p>
+              Developed an AI-powered crowd safety and stampede prevention system to monitor
+              crowd density, detect high-risk zones, and generate real-time alerts for emergency
+              response. Built with AI, Computer Vision and AWS.
+            </p>
+            <div class="project-tags">
+              <span>AI</span><span>Computer Vision</span><span>AWS</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+<!-- Contact -->
+  <section id="contact" class="section section-alt reveal">
+    <div class="container">
+      <h2 class="section-title">Get In <span>Touch</span></h2>
+      <div class="contact-grid">
+        <div class="contact-info reveal-left">
+          <h3>Let's connect!</h3>
+          <p>I'm always open to discussing opportunities as a Cloud Engineer, AWS Cloud Engineer,
+             Java Developer, Full Stack Developer or Software Engineer. Drop me a message!</p>
+          <ul>
+            <li><i class="fa-solid fa-envelope"></i> prabhupadapanda74@gmail.com</li>
+            <li><i class="fa-solid fa-phone"></i> +91 96925 38520</li>
+            <li><i class="fa-solid fa-location-dot"></i> Baleswar, Odisha, India</li>
+            <li><i class="fa-brands fa-linkedin-in"></i> linkedin.com/in/prabhupadapanda12</li>
+            <li><i class="fa-brands fa-github"></i> github.com/prabhupadapanda12-blip</li>
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form reveal-right" novalidate>
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+            <small class="error-msg"></small>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <small class="error-msg"></small>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="5" placeholder="Write your message..." required></textarea>
+            <small class="error-msg"></small>
+          </div>
+          <button type="submit" class="btn btn-primary" id="submit-btn">Send Message</button>
+          <p id="form-status" class="form-status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Prabhupada Panda. Built with <i class="fa-solid fa-heart"></i> using HTML, CSS &amp; JavaScript.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button id="back-to-top" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <script src="script.js"></script>
+</body>
+</html>
