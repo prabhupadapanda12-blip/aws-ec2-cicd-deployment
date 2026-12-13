@@ -22,7 +22,7 @@ jobs:
           sudo rsync -av --delete \
             --exclude='.git/' \
             --exclude='.github/' \
-            ./ /var/www/html/
+            ./PrabhuAwsWebsite/ /var/www/html/
 
       - name: Verify Deployment
         run: |
